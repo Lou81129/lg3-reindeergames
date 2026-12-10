@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reindeer Games — Second Annual LG3 Holiday Tournament</title>
+<meta name="description" content="Where holiday spirit meets bad lies. The Second Annual Reindeer Games, Thursday, December 10.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="styles.css">
+<style>
+.teams{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.team{background:var(--cream,#f6efdf);border:2px solid var(--gold,#b8963e);border-top:6px solid var(--red,#a3191f);border-radius:8px;padding:16px 18px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.team h3{font-family:Georgia,serif;color:var(--green,#1f4d2b);margin:0 0 10px;font-size:1.05rem;letter-spacing:.04em;border-bottom:1px solid var(--gold,#b8963e);padding-bottom:8px}
+.team ul{list-style:none;margin:0;padding:0}
+.team li{padding:5px 0;border-bottom:1px dotted rgba(184,150,62,.5)}
+.team li:last-child{border-bottom:0}
+.team .cap{background:var(--green,#1f4d2b);color:var(--cream,#f6efdf);font:600 .7rem sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;border-radius:99px;margin-left:6px;border:1px solid var(--gold,#b8963e)}
+.res-card{overflow-x:auto;padding:0}
+.res{width:100%;border-collapse:collapse;font-size:.95rem}
+.res th{background:var(--green,#1f4d2b);color:var(--cream,#f6efdf);font:600 .8rem Georgia,serif;letter-spacing:.08em;text-transform:uppercase;padding:10px;text-align:left}
+.res td{padding:10px;border-bottom:1px solid rgba(184,150,62,.4)}
+.res .pt{font:700 1.1rem Georgia,serif;text-align:center}.res th:nth-child(3){text-align:center}
+.res .pl{font:700 1rem Georgia,serif;color:var(--red,#a3191f);white-space:nowrap}
+.res .pay{font-size:.85rem;font-style:italic;opacity:.75}
+.res tr.money .pay{font:700 1rem Georgia,serif;font-style:normal;opacity:1;color:var(--green,#1f4d2b)}
+.res tbody tr:first-child{background:rgba(184,150,62,.18)}
+.res tbody tr:first-child .tm{font-weight:700}
+.ld{margin:16px auto 0;max-width:560px;text-align:center;background:var(--cream,#f6efdf);border:2px solid var(--gold,#b8963e);border-radius:8px;padding:14px}
+.ld span{display:block;font:600 .8rem sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--red,#a3191f)}
+.ld strong{display:block;font:700 1.5rem Georgia,serif;color:var(--green,#1f4d2b);margin:4px 0}
+.ld em{font-size:.9rem}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#results">Results</a><a href="#overview">Overview</a><a href="#schedule">Schedule</a><a href="#teams">Teams</a><a href="#contact">Contact</a><a href="photos/">Photos</a>
+</nav>
+
+<header class="hero" id="home">
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <img class="crest" src="crest.png" width="640" height="622" alt="Reindeer Games crest: a reindeer in a golf cap and scarf, club over his shoulder">
+  <h1>“Where holiday spirit meets bad lies.”</h1>
+  <p class="sub">Second Annual Reindeer Games — LG3 Holiday Tournament</p>
+  <div class="count" aria-label="Countdown to Thursday, December 10">
+    <div><b id="c-days">--</b><span>Days</span></div><div><b id="c-hrs">--</b><span>Hours</span></div>
+    <div><b id="c-min">--</b><span>Min</span></div><div><b id="c-sec">--</b><span>Sec</span></div>
+  </div>
+  <div><a class="btn" href="#results">See the Results</a> <a class="btn" href="photos/">See the Prancer Photos</a></div>
+</header>
+
+<section id="overview">
+  <div class="wrap">
+    <h2>The Tradition</h2>
+    <p>Once a year, LG3 members trade their dignity for reindeer antlers and a little holiday cheer. It started last year. That makes it a tradition. We don't make the rules, we just print them.</p>
+    <p>Expect festive golf, questionable decisions, and lies that were bad long before you got to them. Seven tee times, seven foursomes, one trophy-adjacent prize. Until then, stretch, hydrate, and lower your expectations.</p>
+    <div class="facts">
+      <div class="card"><h3>Field Size</h3>28 players, max<br><span class="note">Seven foursomes</span></div>
+      <div class="card"><h3>Entry Fee</h3>$20 per player</div>
+      <div class="card"><h3>Dress Code</h3>Festive. Antlers encouraged.</div>
+      <div class="card"><h3>Skill Required</h3>None. Clearly.</div>
+    </div>
+  </div>
+</section>
+
+<section id="schedule" class="alt">
+  <div class="wrap">
+    <h2>Schedule</h2>
+    <div class="card" style="margin-bottom:18px">
+      <h3 style="color:var(--red);margin:0 0 .4em">LG3 Holiday Dinner</h3>
+      <p style="margin:0"><strong>Wednesday, December 9</strong> · 6:30 – 9:00 PM</p>
+      <p style="margin:0">Palms Room – Tampa Palms Golf &amp; Country Club</p>
+      <p class="note" style="margin:.6em 0 0">The night before the Games. Pace yourself.</p>
+    </div>
+    <div class="card">
+      <h3 style="color:var(--red);margin:0 0 .4em">Reindeer Games Tournament</h3>
+      <p><strong>Date:</strong> Thursday, December 10</p>
+      <p style="margin-bottom:.4em"><strong>Tee times (AM):</strong></p>
+      <ul class="roster" style="justify-content:flex-start;margin:0 0 .8em"><li>7:59</li><li>8:08</li><li>8:16</li><li>8:24</li><li>8:32</li><li>8:40</li><li>8:48</li></ul>
+      <p class="note" style="margin:0">Foursome assignments will be posted once teams are confirmed.</p>
+      <p><strong>Entry fee:</strong> $20 per player</p>
+      <p style="margin:0"><strong>Prizes:</strong> Paying three places $220 / $120 / $80 with two small tee gifts.</p>
+    </div>
+    <div class="card" style="margin-top:18px">
+      <h3 style="color:var(--green);text-align:center">How to Play</h3>
+      <ul style="margin:0;padding-left:1.2em">
+        <li>Each hole is themed after one of Santa’s reindeer or holiday motifs.</li>
+        <li>Follow the scoring twist for that hole.</li>
+        <li>Keep track of points on the scorecard provided.</li>
+        <li>Highest team total at the end wins! Prizes for first, second & third place.</li>
+      </ul>
+      <p class="note" style="text-align:center;margin:14px 0 0">The twists themselves are a surprise. You'll find out on the tee, and so will everyone else.</p>
+    </div>
+  </div>
+</section>
+
+<section id="results" class="alt">
+  <div class="wrap">
+    <h2>Final Results</h2>
+    <p style="text-align:center;font-style:italic;margin:0 0 1.2em">The sleigh has landed. The scores are final. The excuses are just getting started.</p>
+    <div class="card res-card">
+      <table class="res"><thead><tr><th>Place</th><th>Team</th><th>Points</th><th>Prize</th></tr></thead><tbody><tr class="money"><td class="pl">1st</td><td class="tm">ELF ESTEEM ISSUES</td><td class="pt">41</td><td class="pay">$220</td></tr><tr class="money"><td class="pl">2nd</td><td class="tm">THE BAD SANTAS</td><td class="pt">33</td><td class="pay">$120</td></tr><tr class="money"><td class="pl">3rd</td><td class="tm">SLEIGHIN' IT</td><td class="pt">30</td><td class="pay">$80</td></tr><tr class=""><td class="pl">T-4th</td><td class="tm">THE COAL BARONS</td><td class="pt">27</td><td class="pay">Bragging rights (limited)</td></tr><tr class=""><td class="pl">T-4th</td><td class="tm">THE ABOMINABLE SNOWMEN</td><td class="pt">27</td><td class="pay">Bragging rights (limited)</td></tr><tr class=""><td class="pl">6th</td><td class="tm">THE THREE WISE MEN &amp; THEIR CHAPERONE</td><td class="pt">24</td><td class="pay">Bragging rights (limited)</td></tr><tr class=""><td class="pl">7th</td><td class="tm">HO HO OH NO</td><td class="pt">17</td><td class="pay">Bragging rights (limited)</td></tr></tbody></table>
+    </div>
+    <div class="ld"><span>🏌️ Long Drive Winner</span><strong>JAY BUTLER</strong><em>Elf Esteem Issues — apparently not an issue off the tee.</em></div>
+    <div class="ld"><span>🦌 Prancer Spirit Award</span><strong>SLEIGHIN' IT</strong><em><a href="photos/">See the evidence on the Photo Wall</a></em></div>
+    <p class="note" style="text-align:center;margin-top:1.2em">Congratulations to ELF ESTEEM ISSUES, your Second Annual Reindeer Games champions. HO HO OH NO, the name was a prophecy.</p>
+  </div>
+</section>
+
+<section id="teams">
+  <div class="wrap">
+    <h2>The Teams</h2>
+    <p style="text-align:center;font-style:italic;margin:0 0 1.2em">Seven foursomes. Twenty-eight players. Zero excuses that will be accepted.</p>
+    <div class="teams">
+      <div class="team"><h3>THE BAD SANTAS</h3><ul><li>Brajesh Katare <span class="cap">Captain</span></li><li>Lou Zulli</li><li>Kat Schwendeman</li><li>Jim Laurita</li></ul></div>
+      <div class="team"><h3>THE THREE WISE MEN &amp; THEIR CHAPERONE</h3><ul><li>John Metterle <span class="cap">Captain</span></li><li>Earl Manhold</li><li>William Arnold</li><li>Fred Butler</li></ul></div>
+      <div class="team"><h3>ELF ESTEEM ISSUES</h3><ul><li>Jim Deuschle <span class="cap">Captain</span></li><li>Jay Butler</li><li>David Doody</li><li>Chris Frey</li></ul></div>
+      <div class="team"><h3>THE ABOMINABLE SNOWMEN</h3><ul><li>Jim Dreesen <span class="cap">Captain</span></li><li>Kevin Callagy</li><li>Peter Edwards</li><li>David Weidner</li></ul></div>
+      <div class="team"><h3>SLEIGHIN' IT</h3><ul><li>Gib Johnson <span class="cap">Captain</span></li><li>Kory Rahmanian</li><li>Steve Radulovich</li><li>Robert Cepielik</li></ul></div>
+      <div class="team"><h3>HO HO OH NO</h3><ul><li>Larry Laws <span class="cap">Captain</span></li><li>John Hoffman</li><li>Dennis Gil</li><li>Martin Lebouitz</li></ul></div>
+      <div class="team"><h3>THE COAL BARONS</h3><ul><li>Dave Haara <span class="cap">Captain</span></li><li>Bob Libertiny</li><li>Dwight Ford</li><li>Dan Conlon</li></ul></div>
+    </div>
+    <p class="note" style="text-align:center;margin-top:1.2em">The field is set. Tee assignments will be announced at the course. Your Santa hat is in the swag bag. Wearing it is not optional.</p>
+  </div>
+</section>
+
+<!-- GALLERY HIDDEN until we have photos. To bring it back: remove this comment wrapper and restore the nav link.
+<section id="gallery" class="alt">
+  <div class="wrap">
+    <h2>Gallery</h2>
+    <div class="gallery"><p style="font:italic 1.3rem Georgia,serif;margin:0">Photos from last year coming soon — check back!</p></div>
+  </div>
+</section>
+-->
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <div class="contacts">
+      <div class="card"><div class="ico">⛳</div><h3>Lou Zulli</h3><p class="role">For scheduling and registration questions.</p><a href="mailto:lou.zulli@live.com">✉ lou.zulli@live.com</a><p class="aside">He will answer, eventually. Do not ask him how to hit a fairway.</p></div>
+      <div class="card"><div class="ico">🏌️</div><h3>Dan Conlon</h3><p class="role">For questions about game play or rules.</p><a href="mailto:dconlon3@gmail.com">✉ dconlon3@gmail.com</a><p class="aside">His rulings are final, even when they're wrong. Especially then.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer><img class="lg3" src="lg3-logo.png" width="130" alt="LG3 est. 2019"><br>Reindeer Games, Second Annual · Mulligans are not a love language.</footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
